@@ -2,7 +2,6 @@
 .DS_Store
 /config.js
 node_modules
-.env
 
 ### Jekyll ###
 _site/
@@ -11,3 +10,4 @@ _site/
 
 ### YouTube Descriptions ###
 _descriptions/
+config.bat
